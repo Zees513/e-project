@@ -1,16 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nextag</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <!-- Top Bar -->
     <div class="top-bar">
         <div class="container">
             <div class="row">
@@ -24,12 +27,11 @@
             </div>
         </div>
     </div>
-    
-    <!-- Main Header -->
+
     <header class="main-header">
         <div class="container">
             <nav class="navbar navbar-expand-lg navbar-light">
-                <a class="navbar-brand" href="#">LuxeBags</a>
+                <a class="navbar-brand" href="./index.html">LuxeBags</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                     <span class="navbar-toggler-icon"></span>
                 </button>
@@ -61,17 +63,13 @@
                         <a href="#"><i class="fas fa-search"></i></a>
                         <a href="#"><i class="fas fa-user"></i></a>
                         <a href="#"><i class="fas fa-heart"></i></a>
-                        <a href="#" id="cart-icon">
-                            <i class="fas fa-shopping-cart"></i>
-                            <span class="cart-count" id="cart-count">0</span>
-                        </a>
+                        <a href="#"><i class="fas fa-shopping-cart"></i></a>
                     </div>
                 </div>
             </nav>
         </div>
     </header>
-    
-    <!-- Hero Section -->
+
     <section class="hero-section">
         <div class="hero-content">
             <h1>Elegant Bags for Every Style</h1>
@@ -79,16 +77,14 @@
             <button class="btn btn-primary-custom">Shop Now</button>
         </div>
     </section>
-    
-    <!-- Featured Products Section -->
+
     <section class="py-5">
         <div class="container">
             <div class="section-title">
                 <h2>Featured Products</h2>
                 <p>Explore our handpicked selection of the most stylish and trendy bags</p>
             </div>
-            
-            <!-- Filter Section -->
+
             <div class="filter-section">
                 <button class="filter-btn active" data-filter="all">All</button>
                 <button class="filter-btn" data-filter="handbags">Handbags</button>
@@ -96,18 +92,20 @@
                 <button class="filter-btn" data-filter="clutches">Clutches</button>
                 <button class="filter-btn" data-filter="backpacks">Backpacks</button>
             </div>
-            
+
             <div class="row" id="products-container">
-                <!-- Product 1 -->
-                <div class="col-lg-3 col-md-6 product-item" data-category="handbags">
+
+                <!-- <div class="col-lg-3 col-md-6 product-item" data-category="handbags">
                     <div class="product-card">
                         <div class="product-img-container">
                             <img src="https://picsum.photos/seed/purse1/400/500.jpg" alt="Product" class="product-img">
                             <span class="product-badge">New</span>
                             <div class="product-actions">
                                 <button class="action-btn quick-view" data-id="1"><i class="fas fa-eye"></i></button>
-                                <button class="action-btn add-to-wishlist" data-id="1"><i class="fas fa-heart"></i></button>
-                                <button class="action-btn add-to-cart" data-id="1"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="action-btn add-to-wishlist" data-id="1"><i
+                                        class="fas fa-heart"></i></button>
+                                <button class="action-btn add-to-cart" data-id="1"><i
+                                        class="fas fa-shopping-cart"></i></button>
                             </div>
                         </div>
                         <div class="product-info">
@@ -125,8 +123,7 @@
                         </div>
                     </div>
                 </div>
-                
-                <!-- Product 2 -->
+
                 <div class="col-lg-3 col-md-6 product-item" data-category="wallets">
                     <div class="product-card">
                         <div class="product-img-container">
@@ -134,14 +131,17 @@
                             <span class="product-badge">Sale</span>
                             <div class="product-actions">
                                 <button class="action-btn quick-view" data-id="2"><i class="fas fa-eye"></i></button>
-                                <button class="action-btn add-to-wishlist" data-id="2"><i class="fas fa-heart"></i></button>
-                                <button class="action-btn add-to-cart" data-id="2"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="action-btn add-to-wishlist" data-id="2"><i
+                                        class="fas fa-heart"></i></button>
+                                <button class="action-btn add-to-cart" data-id="2"><i
+                                        class="fas fa-shopping-cart"></i></button>
                             </div>
                         </div>
                         <div class="product-info">
                             <div class="product-category">Wallets</div>
                             <h5 class="product-title">Premium Bifold Wallet</h5>
-                            <div class="product-price">$59.99 <span class="text-muted text-decoration-line-through">$79.99</span></div>
+                            <div class="product-price">$59.99 <span
+                                    class="text-muted text-decoration-line-through">$79.99</span></div>
                             <div class="product-rating">
                                 <i class="fas fa-star"></i>
                                 <i class="fas fa-star"></i>
@@ -153,16 +153,18 @@
                         </div>
                     </div>
                 </div>
-                
-                <!-- Product 3 -->
+
+
                 <div class="col-lg-3 col-md-6 product-item" data-category="clutches">
                     <div class="product-card">
                         <div class="product-img-container">
                             <img src="https://picsum.photos/seed/clutch1/400/500.jpg" alt="Product" class="product-img">
                             <div class="product-actions">
                                 <button class="action-btn quick-view" data-id="3"><i class="fas fa-eye"></i></button>
-                                <button class="action-btn add-to-wishlist" data-id="3"><i class="fas fa-heart"></i></button>
-                                <button class="action-btn add-to-cart" data-id="3"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="action-btn add-to-wishlist" data-id="3"><i
+                                        class="fas fa-heart"></i></button>
+                                <button class="action-btn add-to-cart" data-id="3"><i
+                                        class="fas fa-shopping-cart"></i></button>
                             </div>
                         </div>
                         <div class="product-info">
@@ -180,17 +182,19 @@
                         </div>
                     </div>
                 </div>
-                
-                <!-- Product 4 -->
+
                 <div class="col-lg-3 col-md-6 product-item" data-category="backpacks">
                     <div class="product-card">
                         <div class="product-img-container">
-                            <img src="https://picsum.photos/seed/backpack1/400/500.jpg" alt="Product" class="product-img">
+                            <img src="https://picsum.photos/seed/backpack1/400/500.jpg" alt="Product"
+                                class="product-img">
                             <span class="product-badge">Popular</span>
                             <div class="product-actions">
                                 <button class="action-btn quick-view" data-id="4"><i class="fas fa-eye"></i></button>
-                                <button class="action-btn add-to-wishlist" data-id="4"><i class="fas fa-heart"></i></button>
-                                <button class="action-btn add-to-cart" data-id="4"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="action-btn add-to-wishlist" data-id="4"><i
+                                        class="fas fa-heart"></i></button>
+                                <button class="action-btn add-to-cart" data-id="4"><i
+                                        class="fas fa-shopping-cart"></i></button>
                             </div>
                         </div>
                         <div class="product-info">
@@ -208,16 +212,18 @@
                         </div>
                     </div>
                 </div>
-                
-                <!-- Product 5 -->
+
+
                 <div class="col-lg-3 col-md-6 product-item" data-category="handbags">
                     <div class="product-card">
                         <div class="product-img-container">
                             <img src="https://picsum.photos/seed/purse2/400/500.jpg" alt="Product" class="product-img">
                             <div class="product-actions">
                                 <button class="action-btn quick-view" data-id="5"><i class="fas fa-eye"></i></button>
-                                <button class="action-btn add-to-wishlist" data-id="5"><i class="fas fa-heart"></i></button>
-                                <button class="action-btn add-to-cart" data-id="5"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="action-btn add-to-wishlist" data-id="5"><i
+                                        class="fas fa-heart"></i></button>
+                                <button class="action-btn add-to-cart" data-id="5"><i
+                                        class="fas fa-shopping-cart"></i></button>
                             </div>
                         </div>
                         <div class="product-info">
@@ -235,8 +241,8 @@
                         </div>
                     </div>
                 </div>
-                
-                <!-- Product 6 -->
+
+
                 <div class="col-lg-3 col-md-6 product-item" data-category="wallets">
                     <div class="product-card">
                         <div class="product-img-container">
@@ -244,8 +250,10 @@
                             <span class="product-badge">New</span>
                             <div class="product-actions">
                                 <button class="action-btn quick-view" data-id="6"><i class="fas fa-eye"></i></button>
-                                <button class="action-btn add-to-wishlist" data-id="6"><i class="fas fa-heart"></i></button>
-                                <button class="action-btn add-to-cart" data-id="6"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="action-btn add-to-wishlist" data-id="6"><i
+                                        class="fas fa-heart"></i></button>
+                                <button class="action-btn add-to-cart" data-id="6"><i
+                                        class="fas fa-shopping-cart"></i></button>
                             </div>
                         </div>
                         <div class="product-info">
@@ -263,16 +271,18 @@
                         </div>
                     </div>
                 </div>
-                
-                <!-- Product 7 -->
+
+
                 <div class="col-lg-3 col-md-6 product-item" data-category="clutches">
                     <div class="product-card">
                         <div class="product-img-container">
                             <img src="https://picsum.photos/seed/clutch2/400/500.jpg" alt="Product" class="product-img">
                             <div class="product-actions">
                                 <button class="action-btn quick-view" data-id="7"><i class="fas fa-eye"></i></button>
-                                <button class="action-btn add-to-wishlist" data-id="7"><i class="fas fa-heart"></i></button>
-                                <button class="action-btn add-to-cart" data-id="7"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="action-btn add-to-wishlist" data-id="7"><i
+                                        class="fas fa-heart"></i></button>
+                                <button class="action-btn add-to-cart" data-id="7"><i
+                                        class="fas fa-shopping-cart"></i></button>
                             </div>
                         </div>
                         <div class="product-info">
@@ -290,23 +300,27 @@
                         </div>
                     </div>
                 </div>
-                
-                <!-- Product 8 -->
+
+
                 <div class="col-lg-3 col-md-6 product-item" data-category="backpacks">
                     <div class="product-card">
                         <div class="product-img-container">
-                            <img src="https://picsum.photos/seed/backpack2/400/500.jpg" alt="Product" class="product-img">
+                            <img src="https://picsum.photos/seed/backpack2/400/500.jpg" alt="Product"
+                                class="product-img">
                             <span class="product-badge">Sale</span>
                             <div class="product-actions">
                                 <button class="action-btn quick-view" data-id="8"><i class="fas fa-eye"></i></button>
-                                <button class="action-btn add-to-wishlist" data-id="8"><i class="fas fa-heart"></i></button>
-                                <button class="action-btn add-to-cart" data-id="8"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="action-btn add-to-wishlist" data-id="8"><i
+                                        class="fas fa-heart"></i></button>
+                                <button class="action-btn add-to-cart" data-id="8"><i
+                                        class="fas fa-shopping-cart"></i></button>
                             </div>
                         </div>
                         <div class="product-info">
                             <div class="product-category">Backpacks</div>
                             <h5 class="product-title">Travel Companion Backpack</h5>
-                            <div class="product-price">$99.99 <span class="text-muted text-decoration-line-through">$129.99</span></div>
+                            <div class="product-price">$99.99 <span
+                                    class="text-muted text-decoration-line-through">$129.99</span></div>
                             <div class="product-rating">
                                 <i class="fas fa-star"></i>
                                 <i class="fas fa-star"></i>
@@ -320,20 +334,20 @@
                 </div>
             </div>
         </div>
-    </section>
-    
-    <!-- Categories Section -->
+    </section> -->
+
     <section class="py-5">
         <div class="container">
             <div class="section-title">
                 <h2>Shop by Category</h2>
                 <p>Find the perfect bag for every occasion</p>
             </div>
-            
+
             <div class="row">
                 <div class="col-lg-4 col-md-6">
                     <div class="category-card">
-                        <img src="https://picsum.photos/seed/handbagscat/600/400.jpg" alt="Handbags" class="category-img">
+                        <img src="./images/handbag.jfif" alt="Handbags"
+                            class="category-img">
                         <div class="category-overlay">
                             <h3 class="category-title">Handbags</h3>
                             <p>Stylish & Functional</p>
@@ -341,10 +355,10 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="col-lg-4 col-md-6">
                     <div class="category-card">
-                        <img src="https://picsum.photos/seed/walletscat/600/400.jpg" alt="Wallets" class="category-img">
+                        <img src="./images/apna1.jpg" alt="Wallets" class="category-img">
                         <div class="category-overlay">
                             <h3 class="category-title">Wallets</h3>
                             <p>Compact & Secure</p>
@@ -352,10 +366,11 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="col-lg-4 col-md-6">
                     <div class="category-card">
-                        <img src="https://picsum.photos/seed/clutchescat/600/400.jpg" alt="Clutches" class="category-img">
+                        <img src="./images/clutch.jpg" alt="Clutches"
+                            class="category-img">
                         <div class="category-overlay">
                             <h3 class="category-title">Clutches</h3>
                             <p>Elegant & Sophisticated</p>
@@ -366,172 +381,88 @@
             </div>
         </div>
     </section>
-    
-    <!-- Special Offer Section -->
-    <section class="offer-section">
-        <div class="container">
-            <h2 class="display-4 fw-bold">Limited Time Offer</h2>
-            <p class="lead">Get up to 40% off on selected items</p>
-            
-            <div class="offer-timer">
-                <div class="timer-block">
-                    <div class="timer-value" id="days">05</div>
-                    <div class="timer-label">Days</div>
-                </div>
-                <div class="timer-block">
-                    <div class="timer-value" id="hours">12</div>
-                    <div class="timer-label">Hours</div>
-                </div>
-                <div class="timer-block">
-                    <div class="timer-value" id="minutes">45</div>
-                    <div class="timer-label">Minutes</div>
-                </div>
-                <div class="timer-block">
-                    <div class="timer-value" id="seconds">30</div>
-                    <div class="timer-label">Seconds</div>
-                </div>
+
+<section class="brand-logos text-center">
+    <div class="container">
+        <h2 class="mb-5">Our Trusted Brands</h2>
+        <div class="row justify-content-center align-items-center g-4">
+            <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                <img src="https://via.placeholder.com/150x80?text=Brand+1" alt="Brand 1" class="img-fluid">
             </div>
-            
-            <button class="btn btn-light btn-lg mt-4 px-5 py-3">Shop Sale</button>
-        </div>
-    </section>
-    
-    <!-- Newsletter Section -->
-    <section class="newsletter-section">
-        <div class="container">
-            <div class="section-title text-white">
-                <h2>Subscribe to Our Newsletter</h2>
-                <p class="text-white-50">Get the latest updates on new products and exclusive offers</p>
+            <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                <img src="https://via.placeholder.com/150x80?text=Brand+2" alt="Brand 2" class="img-fluid">
             </div>
-            
-            <form class="newsletter-form" id="newsletter-form">
-                <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
-                <button type="submit" class="newsletter-btn">Subscribe</button>
-            </form>
-        </div>
-    </section>
-    
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="footer-widget">
-                        <h4>About LuxeBags</h4>
-                        <p>We offer a curated collection of premium purses and wallets that combine style, functionality, and quality craftsmanship.</p>
-                        <div class="social-icons">
-                            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
-                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
-                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
-                            <a href="#" class="social-icon"><i class="fab fa-pinterest"></i></a>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="footer-widget">
-                        <h4>Quick Links</h4>
-                        <ul class="footer-links">
-                            <li><a href="#">About Us</a></li>
-                            <li><a href="#">Contact Us</a></li>
-                            <li><a href="#">FAQs</a></li>
-                            <li><a href="#">Shipping & Returns</a></li>
-                            <li><a href="#">Terms & Conditions</a></li>
-                        </ul>
-                    </div>
-                </div>
-                
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="footer-widget">
-                        <h4>Categories</h4>
-                        <ul class="footer-links">
-                            <li><a href="#">Handbags</a></li>
-                            <li><a href="#">Wallets</a></li>
-                            <li><a href="#">Clutches</a></li>
-                            <li><a href="#">Backpacks</a></li>
-                            <li><a href="#">New Arrivals</a></li>
-                        </ul>
-                    </div>
-                </div>
-                
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="footer-widget">
-                        <h4>Contact Info</h4>
-                        <ul class="footer-links">
-                            <li><i class="fas fa-map-marker-alt me-2"></i> 123 Fashion Street, NY 10001</li>
-                            <li><i class="fas fa-phone-alt me-2"></i> +1 234 567 890</li>
-                            <li><i class="fas fa-envelope me-2"></i> info@luxebags.com</li>
-                            <li><i class="fas fa-clock me-2"></i> Mon-Fri: 9am-6pm</li>
-                        </ul>
-                    </div>
-                </div>
+            <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                <img src="https://via.placeholder.com/150x80?text=Brand+3" alt="Brand 3" class="img-fluid">
             </div>
-            
-            <div class="copyright">
-                <p>&copy; 2023 LuxeBags. All Rights Reserved.</p>
+            <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                <img src="https://via.placeholder.com/150x80?text=Brand+4" alt="Brand 4" class="img-fluid">
             </div>
-        </div>
-    </footer>
-    
-    <!-- Toast Container -->
-    <div class="toast-container" id="toast-container"></div>
-    
-    <!-- Quick View Modal -->
-    <div class="modal fade" id="quickViewModal" tabindex="-1" aria-labelledby="quickViewModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="quickViewModalLabel">Product Quick View</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div class="row">
-                        <div class="col-md-6">
-                            <img src="https://picsum.photos/seed/quickview/500/600.jpg" alt="Product" class="img-fluid">
-                        </div>
-                        <div class="col-md-6">
-                            <h3 id="quick-view-title">Product Title</h3>
-                            <div class="product-rating mb-3">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star-half-alt"></i>
-                                <span>(24 Reviews)</span>
-                            </div>
-                            <p class="product-price fs-4 fw-bold" id="quick-view-price">$189.99</p>
-                            <p class="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                            
-                            <div class="mb-4">
-                                <h5>Color:</h5>
-                                <div class="d-flex gap-2">
-                                    <button class="btn btn-sm btn-outline-secondary rounded-circle" style="width: 30px; height: 30px; background-color: #000;"></button>
-                                    <button class="btn btn-sm btn-outline-secondary rounded-circle" style="width: 30px; height: 30px; background-color: #8B4513;"></button>
-                                    <button class="btn btn-sm btn-outline-secondary rounded-circle" style="width: 30px; height: 30px; background-color: #FFC0CB;"></button>
-                                </div>
-                            </div>
-                            
-                            <div class="mb-4">
-                                <h5>Quantity:</h5>
-                                <div class="input-group" style="width: 150px;">
-                                    <button class="btn btn-outline-secondary" type="button" id="minus-btn">-</button>
-                                    <input type="number" class="form-control text-center" id="quantity" value="1" min="1">
-                                    <button class="btn btn-outline-secondary" type="button" id="plus-btn">+</button>
-                                </div>
-                            </div>
-                            
-                            <div class="d-flex gap-3">
-                                <button class="btn btn-primary flex-fill">Add to Cart</button>
-                                <button class="btn btn-outline-secondary"><i class="far fa-heart"></i></button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                <img src="https://via.placeholder.com/150x80?text=Brand+5" alt="Brand 5" class="img-fluid">
+            </div>
+            <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                <img src="https://via.placeholder.com/150x80?text=Brand+6" alt="Brand 6" class="img-fluid">
             </div>
         </div>
     </div>
+</section>
+
+
+<footer>
+  <div class="container-fluid">
+    <div class="row">
+      <!-- About -->
+      <div class="col-12 col-md-4 mb-4">
+        <h5 class="footer-title">About Us</h5>
+        <p>We are a professional company delivering high-quality products and services to our clients worldwide. Your satisfaction is our priority.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-6 col-md-2 mb-4">
+        <h5 class="footer-title">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Resources -->
+      <div class="col-6 col-md-2 mb-4">
+        <h5 class="footer-title">Resources</h5>
+        <ul class="list-unstyled">
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div class="col-12 col-md-4 mb-4">
+        <h5 class="footer-title">Follow Us</h5>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      &copy; 2025 Your Company Name. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+   
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="./script.js"></script>
-  
+
 </body>
+
 </html>
