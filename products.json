@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "name": "Elegant Leather Tote",
+    "category": "Women Purse",
+    "price": 4999,
+    "image": "images/pr1.jpg",
+    "description": "Spacious leather tote with gold-tone accents and durable handles."
+  },
+  {
+    "id": 2,
+    "name": "Classic Shoulder Bag",
+    "category": "Women Purse",
+    "price": 4599,
+    "image": "images/women_purse_2.jpg",
+    "description": "Stylish shoulder bag with multiple inner pockets for daily use."
+  },
+  {
+    "id": 3,
+    "name": "Mini Crossbody Purse",
+    "category": "Women Purse",
+    "price": 3299,
+    "image": "images/women_purse_3.jpg",
+    "description": "Compact crossbody purse with adjustable strap and soft texture."
+  },
+  {
+    "id": 4,
+    "name": "Luxury Clutch Bag",
+    "category": "Women Purse",
+    "price": 5499,
+    "image": "images/women_purse_4.jpg",
+    "description": "Elegant evening clutch bag with metallic finish and magnetic closure."
+  },
+  {
+    "id": 5,
+    "name": "Vintage Satchel Purse",
+    "category": "Women Purse",
+    "price": 4799,
+    "image": "images/women_purse_5.jpg",
+    "description": "Vintage-style satchel purse made from premium faux leather."
+  },
+  {
+    "id": 6,
+    "name": "Floral Print Handbag",
+    "category": "Women Purse",
+    "price": 3899,
+    "image": "images/women_purse_6.jpg",
+    "description": "Trendy floral handbag perfect for spring and summer outfits."
+  },
+  {
+    "id": 7,
+    "name": "Designer Quilted Purse",
+    "category": "Women Purse",
+    "price": 5999,
+    "image": "images/women_purse_7.jpg",
+    "description": "High-quality quilted design purse with metal chain strap."
+  },
+  {
+    "id": 8,
+    "name": "Compact Sling Bag",
+    "category": "Women Purse",
+    "price": 3199,
+    "image": "images/women_purse_8.jpg",
+    "description": "Lightweight sling bag with zipper pocket for travel essentials."
+  },
+  {
+    "id": 9,
+    "name": "Velvet Party Clutch",
+    "category": "Women Purse",
+    "price": 3599,
+    "image": "images/women_purse_9.jpg",
+    "description": "Soft velvet clutch ideal for evening events and parties."
+  },
+  {
+    "id": 10,
+    "name": "Everyday Tote Bag",
+    "category": "Women Purse",
+    "price": 4199,
+    "image": "images/women_purse_10.jpg",
+    "description": "Durable everyday tote with large compartment and zip closure."
+  },
+  {
+    "id": 11,
+    "name": "Modern Hobo Purse",
+    "category": "Women Purse",
+    "price": 4699,
+    "image": "images/women_purse_11.jpg",
+    "description": "Soft-structured hobo purse with wide strap for comfort."
+  },
+  {
+    "id": 12,
+    "name": "Woven Leather Handbag",
+    "category": "Women Purse",
+    "price": 5299,
+    "image": "images/women_purse_12.jpg",
+    "description": "Stylish woven leather handbag with magnetic snap closure."
+  },
+  {
+    "id": 13,
+    "name": "Two-Tone Shoulder Purse",
+    "category": "Women Purse",
+    "price": 4399,
+    "image": "images/women_purse_13.jpg",
+    "description": "Chic two-tone purse with adjustable shoulder strap."
+  },
+  {
+    "id": 14,
+    "name": "Luxury Chain Purse",
+    "category": "Women Purse",
+    "price": 5599,
+    "image": "images/women_purse_14.jpg",
+    "description": "Sophisticated purse with golden chain and sleek design."
+  },
+  {
+    "id": 15,
+    "name": "Pastel Mini Purse",
+    "category": "Women Purse",
+    "price": 2999,
+    "image": "images/women_purse_15.jpg",
+    "description": "Cute mini purse in pastel shades with snap closure."
+  },
+  {
+    "id": 16,
+    "name": "Genuine Leather Wallet",
+    "category": "Men Wallet",
+    "price": 3999,
+    "image": "images/men_wallet_1.jpg",
+    "description": "Classic genuine leather wallet with multiple card slots."
+  },
+  {
+    "id": 17,
+    "name": "Slim Card Holder",
+    "category": "Men Wallet",
+    "price": 2499,
+    "image": "images/men_wallet_2.jpg",
+    "description": "Compact card holder that fits perfectly in pockets."
+  },
+  {
+    "id": 18,
+    "name": "Bi-Fold Leather Wallet",
+    "category": "Men Wallet",
+    "price": 3699,
+    "image": "images/men_wallet_3.jpg",
+    "description": "Premium bi-fold wallet with coin pocket and ID window."
+  },
+  {
+    "id": 19,
+    "name": "Vintage Brown Wallet",
+    "category": "Men Wallet",
+    "price": 3499,
+    "image": "images/men_wallet_4.jpg",
+    "description": "Distressed brown leather wallet with soft inner lining."
+  },
+  {
+    "id": 20,
+    "name": "RFID Blocking Wallet",
+    "category": "Men Wallet",
+    "price": 4199,
+    "image": "images/men_wallet_5.jpg",
+    "description": "Protects against electronic theft with RFID-safe material."
+  },
+  {
+    "id": 21,
+    "name": "Travel Zip Wallet",
+    "category": "Men Wallet",
+    "price": 4599,
+    "image": "images/men_wallet_6.jpg",
+    "description": "Spacious zip-around wallet perfect for travel and security."
+  },
+  {
+    "id": 22,
+    "name": "Minimalist Slim Wallet",
+    "category": "Men Wallet",
+    "price": 2899,
+    "image": "images/men_wallet_7.jpg",
+    "description": "Ultra-slim wallet for minimalists with quick-access slots."
+  },
+  {
+    "id": 23,
+    "name": "Luxury Black Wallet",
+    "category": "Men Wallet",
+    "price": 4699,
+    "image": "images/men_wallet_8.jpg",
+    "description": "Elegant black wallet crafted from fine-grain leather."
+  },
+  {
+    "id": 24,
+    "name": "Carbon Fiber Wallet",
+    "category": "Men Wallet",
+    "price": 4899,
+    "image": "images/men_wallet_9.jpg",
+    "description": "Modern carbon-fiber finish wallet with RFID protection."
+  },
+  {
+    "id": 25,
+    "name": "Classic Fold Wallet",
+    "category": "Men Wallet",
+    "price": 3299,
+    "image": "images/men_wallet_10.jpg",
+    "description": "Traditional fold wallet with multiple compartments."
+  },
+  {
+    "id": 26,
+    "name": "Zipper Coin Wallet",
+    "category": "Men Wallet",
+    "price": 3199,
+    "image": "images/men_wallet_11.jpg",
+    "description": "Functional wallet with secure zipper pocket for coins."
+  },
+  {
+    "id": 27,
+    "name": "Matte Finish Wallet",
+    "category": "Men Wallet",
+    "price": 3399,
+    "image": "images/men_wallet_12.jpg",
+    "description": "Matte finish wallet with reinforced stitching."
+  },
+  {
+    "id": 28,
+    "name": "Handcrafted Leather Wallet",
+    "category": "Men Wallet",
+    "price": 4999,
+    "image": "images/men_wallet_13.jpg",
+    "description": "Handmade leather wallet with elegant detailing."
+  },
+  {
+    "id": 29,
+    "name": "Sporty Fabric Wallet",
+    "category": "Men Wallet",
+    "price": 2699,
+    "image": "images/men_wallet_14.jpg",
+    "description": "Durable fabric wallet for sporty and casual looks."
+  },
+  {
+    "id": 30,
+    "name": "Executive Wallet",
+    "category": "Men Wallet",
+    "price": 5299,
+    "image": "images/men_wallet_15.jpg",
+    "description": "Luxury executive wallet designed for professionals."
+  }
+]
